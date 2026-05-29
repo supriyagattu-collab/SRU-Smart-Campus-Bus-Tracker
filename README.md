@@ -242,18 +242,25 @@ This project demonstrates:
 # 📸 Screenshots
 
 ### 🗺️ Live Tracking Dashboard
-Interactive real-time bus tracking interface with ETA prediction.
+<img width="1891" height="908" alt="image" src="https://github.com/user-attachments/assets/975b900a-43a2-4a3f-9e73-a33f675830c1" />
+<img width="1875" height="911" alt="image" src="https://github.com/user-attachments/assets/8fd3ff6c-a675-4d5e-adcd-49ec78e29ec1" />
+<img width="1876" height="901" alt="image" src="https://github.com/user-attachments/assets/9079add4-a6fd-42b7-9844-b231d765771a" />
+
+
 
 ### 📅 Timetable Management
-Bus schedules with downloadable PDF passes.
+<img width="1903" height="908" alt="image" src="https://github.com/user-attachments/assets/d9752aca-dd9e-41fd-ba47-7de8c39176c1" />
+
 
 ### ⚙️ Staff Dashboard
-Route assignment and alert management panel.
+<img width="1909" height="909" alt="image" src="https://github.com/user-attachments/assets/d04c0863-8795-4a74-bba3-68e2ba0c93d2" />
+
 
 ### 📲 QR Boarding
-Digital QR-based passenger verification simulation.
+<img width="1914" height="903" alt="image" src="https://github.com/user-attachments/assets/cbdb6d6c-ec72-4062-80a6-7f93baa11269" />
+<img width="1884" height="907" alt="image" src="https://github.com/user-attachments/assets/2b5be375-0def-4b0c-b8dc-94a2c006192a" />
 
----
+
 
 # 🌐 Deployment
 
